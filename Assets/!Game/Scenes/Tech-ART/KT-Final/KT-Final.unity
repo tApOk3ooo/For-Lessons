@@ -1522,6 +1522,8 @@ PlayableDirector:
     value: {fileID: 105546057}
   - key: {fileID: 5213785460549047297, guid: 6494853ed793bcc4189ecb468054e881, type: 2}
     value: {fileID: 1763572545}
+  - key: {fileID: 6261613122344649470, guid: 6494853ed793bcc4189ecb468054e881, type: 2}
+    value: {fileID: 1219509910}
   m_ExposedReferences:
     m_References:
     - 921481ca6cc8a2a4582c200228cb8743: {fileID: 1338483291}
@@ -2007,8 +2009,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1570821373}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0072430368, y: 0.9911169, z: -0.118056655, w: 0.06080721}
-  m_LocalPosition: {x: -10.336536, y: -1.3714609, z: 19.087936}
+  m_LocalRotation: {x: 0.0045881355, y: 0.99223685, z: -0.11815445, w: 0.03853022}
+  m_LocalPosition: {x: 24.874779, y: 21.049568, z: -9.167343}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2086,7 +2088,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 60.000004
+    FieldOfView: 40
     OrthographicSize: 5
     NearClipPlane: 0.3
     FarClipPlane: 1000
@@ -2431,7 +2433,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1973097122}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.014122902, y: 0.9857874, z: -0.12488043, w: 0.11148406}
+  m_LocalRotation: {x: -0.057355553, y: 0.9205621, z: 0.14793013, w: 0.3569208}
   m_LocalPosition: {x: -13.4956, y: -0.11908007, z: 22.986168}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
