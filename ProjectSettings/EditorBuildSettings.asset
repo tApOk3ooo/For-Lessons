@@ -8,5 +8,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Develop-Unity-Sytems/KT6-Town_Defence/TEST.unity
     guid: 07b096b16d1b9204ebc5f4f99fcda395
+  - enabled: 1
+    path: Assets/Scenes/Develop-Unity-Sytems/KT_Audio/KT_Audio.unity
+    guid: 444544feac93a6b41ad8d7b1fab24332
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
